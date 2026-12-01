@@ -1,0 +1,34 @@
+{
+  "name": "Blueprint",
+  "mission": "Latest project: Heart of the Valley",
+  "isSample": false,
+  "members": [
+    {
+      "id": "anvi",
+      "name": "Anvita",
+      "role": "Developer",
+      "bio": "Loves to swim, read, and listen to music",
+      "github": "anvi-rgb",
+      "linkedin": "https://www.linkedin.com/in/anvita-y-b829b82a3/",
+      "avatarUrl": "/images/anvi.jpg"
+    },
+    {
+      "id": "teammate-two",
+      "name": "Dev 2",
+      "role": "Developer",
+      "bio": "",
+      "github": "",
+      "linkedin": "",
+      "avatarUrl": ""
+    },
+    {
+      "id": "teammate-three",
+      "name": "Dev 3",
+      "role": "Developer",
+      "bio": "",
+      "github": "",
+      "linkedin": "",
+      "avatarUrl": ""
+    }
+  ]
+}
